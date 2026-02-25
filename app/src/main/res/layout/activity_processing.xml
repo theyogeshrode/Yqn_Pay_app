@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="40dp"
+    android:background="@color/white">
+
+    <ImageView
+        android:id="@+id/qr_image"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_marginBottom="28dp"
+        android:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/card_icon"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:text="📲"
+        android:textSize="52sp"
+        android:gravity="center"
+        android:background="@color/success_light"
+        android:layout_marginBottom="28dp"
+        android:visibility="gone"/>
+
+    <ProgressBar
+        android:id="@+id/spinner"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginBottom="28dp"
+        android:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/proc_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ready for Card"
+        android:textColor="@color/text"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/proc_desc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="@color/text_sec"
+        android:textSize="15sp"
+        android:gravity="center"
+        android:layout_marginTop="8dp"
+        android:lineSpacingMultiplier="1.4"/>
+
+    <TextView
+        android:id="@+id/proc_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="@color/text"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="@color/surface"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:layout_marginTop="24dp"/>
+</LinearLayout>
